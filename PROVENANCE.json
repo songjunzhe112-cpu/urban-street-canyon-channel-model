@@ -1,0 +1,53 @@
+{
+  "source_snapshot": "frozen_fig6_reference_20261210",
+  "figure_revision": "frozen_fig6_arrayyaw90_20261211",
+  "files": {
+    "matlab/LOS_of_Auto_obj_to_pl_4.m": {
+      "original_sha256": "3e26f5bac7d30726bbbf22071baf29123a81df46744364f179817f2bf9c08972",
+      "exported_sha256": "3b70a589dfa1187bf0e28f2b3bb0c1d187d3f36b5c218c59d1ee21381af8b898",
+      "retained_local_functions": [
+        "batchLOSPrediction",
+        "batchLinkScatters",
+        "compute_Ez_region_improved",
+        "fresnel_integral_improved",
+        "pointSideRelativeToLine",
+        "pointToLineProjection",
+        "isLineSegmentBlocked",
+        "doLinesIntersect",
+        "pointToLineDistance",
+        "computeSimplePathLoss",
+        "compute3GPPLOSPathLoss",
+        "computeScatterFieldForSide",
+        "computeScatterToRX_DiffractionField",
+        "compute_recursive_E_LOS_modified",
+        "identifyDynamicVisibleBuildings",
+        "separateBuildingsBySide_Dynamic",
+        "processSideBuildings_Dynamic",
+        "extractVisiblePoints",
+        "computeScatterParametersForRX"
+      ]
+    },
+    "matlab/Copy_of_Auto_obj_to_pl_4.m": {
+      "original_sha256": "7af1e4774877286059b46a098199f8c05bb4c198877d5332e00fc583d57298c7",
+      "exported_sha256": "19104f433ba7fb2229ef96b81be6e987e6654a7e5d878b72d6e3769d7e35b6f5",
+      "retained_local_functions": [
+        "batchNLOSPrediction",
+        "batchAngle",
+        "batchBreakpointCorner",
+        "batchNLOSSide",
+        "computeScatterParameters",
+        "predict_Simple_PathLoss",
+        "compute_3GPP_PathLoss",
+        "predict_PathLoss_fromParams_side",
+        "compute_recursive_E_improved",
+        "compute_Ez_region_improved",
+        "compute_Efinal_Pr_improved",
+        "fresnel_integral_improved"
+      ]
+    },
+    "matlab/paper_route_blockage.m": {
+      "sha256": "b1a1d71b300ed863f7b9d780eff4e2ee4f49db538c2b3cc1f835e483c5976779",
+      "scope": "Unmodified shared blockage helper from the project root"
+    }
+  }
+}
